@@ -1,0 +1,43 @@
+body{
+    animation: fondoColor 6s infinite;
+}
+
+@keyframes fondoColor {
+    0%   { background-color: #740909; }
+    16%  { background-color: #00A651; }
+    33%  { background-color: #FFD700; }
+    50%  { background-color: #D22630; }
+    66%  { background-color: #8A1538; }
+    83%  { background-color: #05455a; }
+    100% { background-color: #0057B8; }
+}
+
+h1, h2 ,h3{
+    text-align: center;
+    color:rgb(84, 154, 158);
+    font-family: 'Times New Roman', Times, serif;
+}
+input{
+    padding: 8px;
+    border-radius: 30px;
+}
+div{
+
+    display: flex;
+}
+button{
+    margin: 5px;
+    background-color: #740909;
+    color: white;
+}
+span{
+    margin: 10px 0;
+    color: aliceblue;
+    padding: 10px;
+    height: 10px;
+}
+label{
+    color: #0057B8;
+    font-size: 20px;
+    font-style: italic;
+}

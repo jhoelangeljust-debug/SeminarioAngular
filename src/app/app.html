@@ -1,0 +1,21 @@
+<body>
+  
+<h1>{{ title }}</h1>
+
+@for(figurita of figuritas; track figurita; let i = $index)
+{
+<div>
+  <span>
+    {{figurita.nombre}}
+  </span>
+    <button (click)="figurita.favorito=!figurita.favorito">⭐</button>
+    <span *ngIf="figurita.favorito">Favorito</span>
+  <button (click)="eliminar(i)">Eliminar</button>
+</div>
+}
+<label for="nuevo">Nueva figurita!!!</label>
+<input id="nuevo" [(ngModel)] = "nuevaFigurita" placeholder="Nombre del jugador">
+<button (click)="agregar()">Agregar</button>
+
+</body>
+
